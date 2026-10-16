@@ -1,0 +1,2233 @@
+#include <windows.h>
+#include <stdio.h>
+
+BOOL APIENTRY DllMain(HMODULE hModule, DWORD reason, LPVOID lpReserved) {
+    switch (reason) {
+        case DLL_PROCESS_ATTACH: break;
+        case DLL_THREAD_ATTACH: break;
+        case DLL_THREAD_DETACH: break;
+        case DLL_PROCESS_DETACH: break;
+    }
+    return TRUE;
+}
+
+extern "C" __declspec(dllexport) int itnt49P5V(int param) {
+    int result = param * 105 + 206;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ZWOjlRWhc(int param) {
+    int result = param * 22 + 194;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Asr4dl8R3(int param) {
+    int result = param * 110 + 8;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int jkSrSxT8M(int param) {
+    int result = param * 45 + 398;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int efxcO351S(int param) {
+    int result = param * 13 + 439;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 8MBRZylb5(int param) {
+    int result = param * 99 + 480;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int fB6D6Kn54(int param) {
+    int result = param * 93 + 458;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ciNBkpDdE(int param) {
+    int result = param * 24 + 460;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int WGcvEldJS(int param) {
+    int result = param * 57 + 64;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int q1lwgrgT4(int param) {
+    int result = param * 4 + 374;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Fh8T2dOrz(int param) {
+    int result = param * 47 + 29;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int snFIUnRHN(int param) {
+    int result = param * 7 + 13;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int NOF2i7WPA(int param) {
+    int result = param * 21 + 312;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int EgU9BtalV(int param) {
+    int result = param * 104 + 115;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int aR2KKQoGS(int param) {
+    int result = param * 105 + 463;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int BLXCd53Sz(int param) {
+    int result = param * 63 + 262;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ayFgol1G6(int param) {
+    int result = param * 45 + 299;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int cgxPoyI6N(int param) {
+    int result = param * 83 + 374;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int fIH7H4rMo(int param) {
+    int result = param * 8 + 227;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ps02AUzKM(int param) {
+    int result = param * 23 + 334;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int LupWSJMOf(int param) {
+    int result = param * 35 + 173;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int teHQHu9uJ(int param) {
+    int result = param * 98 + 208;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Fz2xyand5(int param) {
+    int result = param * 27 + 47;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int KzvpcVWWB(int param) {
+    int result = param * 114 + 147;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int wdvmuSR7j(int param) {
+    int result = param * 49 + 135;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int WBTsaW4j9(int param) {
+    int result = param * 16 + 445;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int zU1hps5i3(int param) {
+    int result = param * 79 + 239;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 4nQ2Qv4Q6(int param) {
+    int result = param * 90 + 124;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 7inptdUMT(int param) {
+    int result = param * 97 + 75;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int AZsISQI9I(int param) {
+    int result = param * 120 + 287;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int WyYLi8poy(int param) {
+    int result = param * 100 + 186;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int bga9Oenmv(int param) {
+    int result = param * 46 + 289;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 5YCYzq2zA(int param) {
+    int result = param * 104 + 443;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int e0oaWXtmc(int param) {
+    int result = param * 86 + 40;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int IAhdvhZIO(int param) {
+    int result = param * 40 + 306;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int wecNK4jEI(int param) {
+    int result = param * 86 + 331;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 1d2FSUU3a(int param) {
+    int result = param * 85 + 58;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int IN5N3qY6y(int param) {
+    int result = param * 59 + 269;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int puGO5hxki(int param) {
+    int result = param * 30 + 280;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 512iNJllZ(int param) {
+    int result = param * 110 + 230;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int WtDTrU4sy(int param) {
+    int result = param * 48 + 222;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Eqmrg4kRm(int param) {
+    int result = param * 42 + 260;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 2pxkE3JQe(int param) {
+    int result = param * 78 + 306;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int nRAqjR01V(int param) {
+    int result = param * 21 + 379;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int CHxG0el8q(int param) {
+    int result = param * 72 + 178;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int gm3RZyvfg(int param) {
+    int result = param * 118 + 63;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ZwrU72Z27(int param) {
+    int result = param * 40 + 191;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int yObQSlI5N(int param) {
+    int result = param * 33 + 255;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int BYjAzRVG2(int param) {
+    int result = param * 28 + 409;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int mtNgr2bFV(int param) {
+    int result = param * 97 + 30;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int RSuI3jslV(int param) {
+    int result = param * 7 + 187;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int hBM0ekT1e(int param) {
+    int result = param * 76 + 218;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int j51DGhk2U(int param) {
+    int result = param * 85 + 104;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int DoMUxQTPn(int param) {
+    int result = param * 48 + 255;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int VwvXmyYrk(int param) {
+    int result = param * 14 + 431;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int VL5QSpyXs(int param) {
+    int result = param * 114 + 467;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 8lSwZVLBm(int param) {
+    int result = param * 111 + 426;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ydLRlMWmb(int param) {
+    int result = param * 34 + 287;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int O2kzNEW3H(int param) {
+    int result = param * 77 + 8;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int WdQCPIJmS(int param) {
+    int result = param * 59 + 457;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int HoyerQ9RE(int param) {
+    int result = param * 82 + 223;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int lsBPJG8lT(int param) {
+    int result = param * 99 + 43;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int lqbnz4uCF(int param) {
+    int result = param * 23 + 396;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ugSd05zrQ(int param) {
+    int result = param * 37 + 254;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Kqto3dsZ9(int param) {
+    int result = param * 58 + 425;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 1pAbUBKYq(int param) {
+    int result = param * 82 + 490;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 7Sdi1SWG0(int param) {
+    int result = param * 78 + 266;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int B92jMo3Xf(int param) {
+    int result = param * 22 + 350;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int c1DbMucRB(int param) {
+    int result = param * 68 + 87;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int IN2U97DRM(int param) {
+    int result = param * 105 + 65;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 24vgRgibB(int param) {
+    int result = param * 91 + 279;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int x2lwG66ug(int param) {
+    int result = param * 98 + 483;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Zc5Q4wm5R(int param) {
+    int result = param * 105 + 297;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int UnnMdTjpY(int param) {
+    int result = param * 58 + 409;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Zq0sWV4O2(int param) {
+    int result = param * 76 + 30;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int TfQ9EDxa4(int param) {
+    int result = param * 82 + 174;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int X0rNlsBOx(int param) {
+    int result = param * 103 + 57;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int bhmbK5YPz(int param) {
+    int result = param * 102 + 107;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 7PtQJqoQv(int param) {
+    int result = param * 59 + 409;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int x3cQIB86j(int param) {
+    int result = param * 45 + 348;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int e2elfB8R3(int param) {
+    int result = param * 47 + 359;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int PbdqAOVOE(int param) {
+    int result = param * 116 + 371;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int pOIAqyqEK(int param) {
+    int result = param * 33 + 158;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int z3u5iCD4m(int param) {
+    int result = param * 71 + 228;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int stOzkpwVQ(int param) {
+    int result = param * 109 + 116;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int vba0f0kSE(int param) {
+    int result = param * 16 + 25;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 6ss19b4xd(int param) {
+    int result = param * 92 + 216;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int LLt97evXy(int param) {
+    int result = param * 92 + 192;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int LGrDpsK7M(int param) {
+    int result = param * 120 + 145;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 2Q03wzFQ6(int param) {
+    int result = param * 55 + 195;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int vGpo54DyM(int param) {
+    int result = param * 71 + 435;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int D3USRqoLl(int param) {
+    int result = param * 59 + 280;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int sPqBcSQ7e(int param) {
+    int result = param * 56 + 307;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int WnNCrAMyx(int param) {
+    int result = param * 74 + 333;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int F1g0ULavQ(int param) {
+    int result = param * 60 + 260;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int IXDGLkB3Z(int param) {
+    int result = param * 6 + 477;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int XfVdzIrhY(int param) {
+    int result = param * 28 + 212;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int btPhfDyUi(int param) {
+    int result = param * 98 + 27;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int s44GuCR0f(int param) {
+    int result = param * 86 + 439;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ILzNsvEno(int param) {
+    int result = param * 74 + 221;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ULaIaYBfR(int param) {
+    int result = param * 114 + 500;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 7HK85YGzf(int param) {
+    int result = param * 112 + 179;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 9vwI3vWK4(int param) {
+    int result = param * 117 + 337;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int iiQs1y6nl(int param) {
+    int result = param * 63 + 279;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int IAUYj0uQo(int param) {
+    int result = param * 3 + 177;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int iAKPWPPzZ(int param) {
+    int result = param * 85 + 499;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 7swg52csd(int param) {
+    int result = param * 106 + 337;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 4u4ZdQWZF(int param) {
+    int result = param * 61 + 13;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Q66tL1WT0(int param) {
+    int result = param * 81 + 201;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int zjZRkgQnS(int param) {
+    int result = param * 56 + 118;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 7NS7lizS1(int param) {
+    int result = param * 90 + 370;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 17O6vv0sV(int param) {
+    int result = param * 49 + 304;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 5rtxuvX3i(int param) {
+    int result = param * 89 + 352;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int BKgo75c8U(int param) {
+    int result = param * 56 + 287;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ZJR1EBYEt(int param) {
+    int result = param * 9 + 280;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int JIdMykEB1(int param) {
+    int result = param * 55 + 375;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 4ArRjb7B1(int param) {
+    int result = param * 93 + 427;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int XY8Qdha6Q(int param) {
+    int result = param * 81 + 325;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int fpX9pvzfN(int param) {
+    int result = param * 19 + 197;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int CyaPbOEq8(int param) {
+    int result = param * 89 + 446;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Hb4HV4QZc(int param) {
+    int result = param * 25 + 403;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int NM628hX7d(int param) {
+    int result = param * 48 + 354;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int yXrGH6BQF(int param) {
+    int result = param * 73 + 102;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int U4WmnH6qx(int param) {
+    int result = param * 15 + 10;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ufxIMYv4Z(int param) {
+    int result = param * 21 + 366;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 8szxiBTGO(int param) {
+    int result = param * 35 + 440;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 9YJZLTdcg(int param) {
+    int result = param * 96 + 263;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int DdpTaOE46(int param) {
+    int result = param * 99 + 247;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int mbwZul7va(int param) {
+    int result = param * 12 + 400;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 2zojHGyR9(int param) {
+    int result = param * 112 + 361;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int uCKRaHcR6(int param) {
+    int result = param * 108 + 29;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int o11UEXQg2(int param) {
+    int result = param * 105 + 441;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int hSeeJRPHd(int param) {
+    int result = param * 106 + 408;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 7ApuHqQjE(int param) {
+    int result = param * 81 + 116;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int cHObX1Qvx(int param) {
+    int result = param * 74 + 284;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Wy76yUBx2(int param) {
+    int result = param * 106 + 129;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int xStpW0WP5(int param) {
+    int result = param * 75 + 130;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int k8sozbRoS(int param) {
+    int result = param * 21 + 323;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int xC35of1sI(int param) {
+    int result = param * 10 + 6;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int lY0PfjSs9(int param) {
+    int result = param * 64 + 277;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int WGtboROT8(int param) {
+    int result = param * 45 + 40;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int AR74td99J(int param) {
+    int result = param * 16 + 55;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int w8kusiyZi(int param) {
+    int result = param * 54 + 188;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int yt2uT1vOF(int param) {
+    int result = param * 26 + 472;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Z2ynyrHb1(int param) {
+    int result = param * 19 + 23;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 1KES8C3Tc(int param) {
+    int result = param * 49 + 451;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 4zT6RixZh(int param) {
+    int result = param * 27 + 130;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int JxV4ytXJ1(int param) {
+    int result = param * 28 + 180;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 8MBWUoHTR(int param) {
+    int result = param * 105 + 318;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int CNuEAK8NQ(int param) {
+    int result = param * 109 + 72;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int dggvFpsRm(int param) {
+    int result = param * 115 + 203;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int YE4bbas2P(int param) {
+    int result = param * 90 + 176;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int WUVntQWIu(int param) {
+    int result = param * 25 + 188;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ixgeK9NnR(int param) {
+    int result = param * 82 + 428;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int nHZV4N4SP(int param) {
+    int result = param * 91 + 276;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Fl9yxKQPV(int param) {
+    int result = param * 92 + 278;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int nfC4Jb30J(int param) {
+    int result = param * 68 + 450;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Xo1B646Pf(int param) {
+    int result = param * 4 + 385;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int eV7BgPHb9(int param) {
+    int result = param * 118 + 190;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int qIFbqnInR(int param) {
+    int result = param * 116 + 156;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 07EEk2TqL(int param) {
+    int result = param * 40 + 80;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int rvYOTYjpw(int param) {
+    int result = param * 34 + 350;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ieMBRlK96(int param) {
+    int result = param * 68 + 25;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int FkbA7XKHZ(int param) {
+    int result = param * 19 + 184;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 9yhLpLqQV(int param) {
+    int result = param * 27 + 167;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int RlxFmajJy(int param) {
+    int result = param * 37 + 397;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 4VfIjpvG3(int param) {
+    int result = param * 40 + 448;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 8bn4VFLih(int param) {
+    int result = param * 56 + 355;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int cKEWRFpcj(int param) {
+    int result = param * 117 + 389;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int oE1CGxtk6(int param) {
+    int result = param * 49 + 280;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 7wEQgCRYt(int param) {
+    int result = param * 97 + 319;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 8pMc8MWcT(int param) {
+    int result = param * 48 + 458;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int renj2Vt0f(int param) {
+    int result = param * 117 + 266;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 47jLVTxyG(int param) {
+    int result = param * 68 + 64;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ByPHqXcnc(int param) {
+    int result = param * 32 + 324;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int sVrsnTDL0(int param) {
+    int result = param * 30 + 22;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int AnC1NBLmB(int param) {
+    int result = param * 58 + 263;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int JiMGMfv5x(int param) {
+    int result = param * 63 + 222;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Ln41HW2N6(int param) {
+    int result = param * 66 + 348;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int qdXJvoO3n(int param) {
+    int result = param * 119 + 335;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int fLRsFHlwC(int param) {
+    int result = param * 101 + 102;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int rYo4E2tBL(int param) {
+    int result = param * 23 + 230;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ozYqF2cHt(int param) {
+    int result = param * 64 + 160;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int OtUn5Z3Lu(int param) {
+    int result = param * 40 + 6;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int fm1l2fxNg(int param) {
+    int result = param * 100 + 317;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int jHC3P5UzC(int param) {
+    int result = param * 53 + 159;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int CnNnRoFSK(int param) {
+    int result = param * 24 + 227;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int x4ZfirSuh(int param) {
+    int result = param * 37 + 302;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int h15bPlnt7(int param) {
+    int result = param * 98 + 260;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int MHX84KeLK(int param) {
+    int result = param * 83 + 454;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int GFQosxjuU(int param) {
+    int result = param * 114 + 79;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int gmqCPbeeF(int param) {
+    int result = param * 116 + 314;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int HVUEkzhXD(int param) {
+    int result = param * 28 + 132;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int cda9Zd7BZ(int param) {
+    int result = param * 106 + 82;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int WoMOjlUNt(int param) {
+    int result = param * 82 + 174;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int j8fNaSab2(int param) {
+    int result = param * 55 + 277;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 1z0faz4e9(int param) {
+    int result = param * 7 + 386;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 7qpNwUOAu(int param) {
+    int result = param * 45 + 95;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int nZh2OtaiK(int param) {
+    int result = param * 38 + 34;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 6kTFFmrV9(int param) {
+    int result = param * 33 + 372;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int EvdyR6E3p(int param) {
+    int result = param * 9 + 105;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 64HlG6D5G(int param) {
+    int result = param * 24 + 378;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int uGFh3pEc7(int param) {
+    int result = param * 118 + 271;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 9SyZ2HCbz(int param) {
+    int result = param * 82 + 195;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ry6j65dHw(int param) {
+    int result = param * 90 + 85;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 4kFgpoO2k(int param) {
+    int result = param * 30 + 72;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int xbW4wDoxd(int param) {
+    int result = param * 20 + 412;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int du0Uzg4vk(int param) {
+    int result = param * 14 + 187;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int vsYZ93mJv(int param) {
+    int result = param * 30 + 225;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int jVWhnzRNF(int param) {
+    int result = param * 65 + 412;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int XSVpN3Q88(int param) {
+    int result = param * 89 + 370;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int OEYiGjgEB(int param) {
+    int result = param * 32 + 153;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int oGzoNsZNP(int param) {
+    int result = param * 107 + 486;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int r5d49UHIs(int param) {
+    int result = param * 66 + 7;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int RXXImUfPq(int param) {
+    int result = param * 97 + 481;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int E9i4yZtpY(int param) {
+    int result = param * 77 + 167;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int gPajBsfgN(int param) {
+    int result = param * 107 + 79;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 2RQzGuJnq(int param) {
+    int result = param * 78 + 393;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int mZBWfOyC5(int param) {
+    int result = param * 17 + 298;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int hP7LC4AmQ(int param) {
+    int result = param * 4 + 491;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int nNhsvmAA5(int param) {
+    int result = param * 32 + 232;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int bri58kC2w(int param) {
+    int result = param * 110 + 305;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int VCT2Znkgj(int param) {
+    int result = param * 105 + 261;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int UyDecjvhj(int param) {
+    int result = param * 6 + 176;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int kvKDzrQi5(int param) {
+    int result = param * 45 + 305;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 2mMfcR40Z(int param) {
+    int result = param * 94 + 431;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int cfYpF4PUv(int param) {
+    int result = param * 94 + 381;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int yovRHtouk(int param) {
+    int result = param * 14 + 388;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int iUHePMi7Y(int param) {
+    int result = param * 42 + 58;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 9yS1L2ojG(int param) {
+    int result = param * 35 + 262;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 1pmxF2lro(int param) {
+    int result = param * 27 + 34;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int dZXgf7uuj(int param) {
+    int result = param * 108 + 214;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 0d5nLWdom(int param) {
+    int result = param * 10 + 256;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 3pasn0rtC(int param) {
+    int result = param * 11 + 426;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int NcC8kiUqV(int param) {
+    int result = param * 107 + 347;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int NA1RfJizT(int param) {
+    int result = param * 61 + 364;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int iro2IgIaW(int param) {
+    int result = param * 24 + 135;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int lsCwLPCF3(int param) {
+    int result = param * 100 + 382;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int hulyrIpq6(int param) {
+    int result = param * 34 + 112;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 9eSg2EutO(int param) {
+    int result = param * 84 + 107;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 98mcSuN1S(int param) {
+    int result = param * 85 + 129;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int luo04uCYq(int param) {
+    int result = param * 104 + 143;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int FdTLDbx5j(int param) {
+    int result = param * 36 + 256;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int WeyUKEHPJ(int param) {
+    int result = param * 49 + 492;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int zvJsyLSnM(int param) {
+    int result = param * 24 + 283;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 6lMUxoqoT(int param) {
+    int result = param * 31 + 129;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int SXuIsmDPS(int param) {
+    int result = param * 97 + 369;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int tr4u4Kl2K(int param) {
+    int result = param * 54 + 265;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 6kaQOWK6l(int param) {
+    int result = param * 27 + 202;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int PlsMcbJoA(int param) {
+    int result = param * 110 + 242;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 4aI0cUUeE(int param) {
+    int result = param * 79 + 457;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int a1gsdSZGH(int param) {
+    int result = param * 81 + 167;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int bO877reD1(int param) {
+    int result = param * 90 + 377;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int p7lCd6Trn(int param) {
+    int result = param * 4 + 370;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int zIOhHBcku(int param) {
+    int result = param * 30 + 250;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int VEM4NFavy(int param) {
+    int result = param * 36 + 423;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int qcrVLUpKx(int param) {
+    int result = param * 98 + 332;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int oOcwEpQkz(int param) {
+    int result = param * 60 + 338;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 4brTrP55x(int param) {
+    int result = param * 111 + 447;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int vFoTH4kkW(int param) {
+    int result = param * 6 + 476;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int vcF8U3eP3(int param) {
+    int result = param * 47 + 465;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int O7fvcM6Ga(int param) {
+    int result = param * 63 + 241;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int kucqO9QIf(int param) {
+    int result = param * 10 + 104;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int dRAjZ3JBo(int param) {
+    int result = param * 54 + 490;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 7yLzLDQA1(int param) {
+    int result = param * 54 + 150;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int U1Hj73u7F(int param) {
+    int result = param * 81 + 164;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 8jVpBsnJP(int param) {
+    int result = param * 51 + 421;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int PHcXtL6qt(int param) {
+    int result = param * 99 + 278;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int LG7XuJ7y4(int param) {
+    int result = param * 67 + 353;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int jiVTNbKYD(int param) {
+    int result = param * 66 + 71;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int PaDvvRNCm(int param) {
+    int result = param * 55 + 16;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int QetpOBdL5(int param) {
+    int result = param * 32 + 177;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ujpwoebj4(int param) {
+    int result = param * 38 + 133;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int B6YTAV7RP(int param) {
+    int result = param * 44 + 219;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int E7YpXuTwR(int param) {
+    int result = param * 94 + 295;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int vio02rQ2G(int param) {
+    int result = param * 74 + 335;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int dpwiMhkZ7(int param) {
+    int result = param * 71 + 387;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int nrthKqjJV(int param) {
+    int result = param * 95 + 10;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int UJoq43s2Z(int param) {
+    int result = param * 97 + 308;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int vnd3xizSZ(int param) {
+    int result = param * 37 + 301;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 9fEf4lo3M(int param) {
+    int result = param * 95 + 475;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int J1KX3PQJ6(int param) {
+    int result = param * 116 + 340;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int BG2ha9HyE(int param) {
+    int result = param * 44 + 259;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int B0t8Fvud3(int param) {
+    int result = param * 31 + 366;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int tQk4FXKao(int param) {
+    int result = param * 99 + 290;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int dbVbWyBhZ(int param) {
+    int result = param * 114 + 146;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int XCk71jZjb(int param) {
+    int result = param * 30 + 385;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 0wrxIItHC(int param) {
+    int result = param * 109 + 351;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 8m33gyADg(int param) {
+    int result = param * 7 + 19;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Bl9akbTBG(int param) {
+    int result = param * 85 + 353;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int T0YBzfwaE(int param) {
+    int result = param * 19 + 256;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int PIXvfndRg(int param) {
+    int result = param * 54 + 4;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int l3S24o6q6(int param) {
+    int result = param * 89 + 73;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int XzSmruGgU(int param) {
+    int result = param * 60 + 253;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int MLC2xjIBw(int param) {
+    int result = param * 35 + 420;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int KTPDTOqwq(int param) {
+    int result = param * 118 + 99;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int frD8gyUnb(int param) {
+    int result = param * 105 + 210;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int fI1XeVoTO(int param) {
+    int result = param * 105 + 70;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int dxcblw3c6(int param) {
+    int result = param * 8 + 6;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int S3rmPayGM(int param) {
+    int result = param * 12 + 331;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int xAxd0d8WA(int param) {
+    int result = param * 60 + 59;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int a4MtEiO5B(int param) {
+    int result = param * 116 + 429;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int RcZXrys8s(int param) {
+    int result = param * 57 + 198;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int JhVFnPuXL(int param) {
+    int result = param * 20 + 283;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int gEzzqbttO(int param) {
+    int result = param * 24 + 26;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int gisxhjBCs(int param) {
+    int result = param * 92 + 164;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 4hbOswHiR(int param) {
+    int result = param * 3 + 339;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int G2jYW0ejl(int param) {
+    int result = param * 26 + 92;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int oO1v8L9Vp(int param) {
+    int result = param * 56 + 169;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int KJDEpFtpJ(int param) {
+    int result = param * 60 + 142;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int womkdCLO7(int param) {
+    int result = param * 23 + 31;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int kFmicAznV(int param) {
+    int result = param * 4 + 18;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int L8uSi3FHU(int param) {
+    int result = param * 71 + 235;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int jya8iK66Y(int param) {
+    int result = param * 51 + 22;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int a8Z077det(int param) {
+    int result = param * 108 + 490;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 17X0PsTJX(int param) {
+    int result = param * 94 + 148;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int W9AF5mNHt(int param) {
+    int result = param * 32 + 42;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int CdbnCGEiT(int param) {
+    int result = param * 22 + 341;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int OA5DM2sgH(int param) {
+    int result = param * 56 + 230;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int wmk1H2v5q(int param) {
+    int result = param * 29 + 286;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int q05sfPg3q(int param) {
+    int result = param * 106 + 165;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int hgyICifCL(int param) {
+    int result = param * 68 + 397;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Cj1H85nTH(int param) {
+    int result = param * 70 + 155;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ilBsYc2uK(int param) {
+    int result = param * 10 + 370;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int vbj2lQCQ1(int param) {
+    int result = param * 56 + 200;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int k8QYsuTU9(int param) {
+    int result = param * 46 + 121;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int EUHuja1Xe(int param) {
+    int result = param * 6 + 406;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int bYeetZrzt(int param) {
+    int result = param * 48 + 438;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int WhBuRfKPQ(int param) {
+    int result = param * 117 + 481;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int PRpUOHrPe(int param) {
+    int result = param * 114 + 477;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Mb6nKEiVd(int param) {
+    int result = param * 53 + 370;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int G2pdGLQkI(int param) {
+    int result = param * 116 + 164;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 8c6NmwHUM(int param) {
+    int result = param * 66 + 333;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int V7fWWIuk1(int param) {
+    int result = param * 67 + 352;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int z7nUR4THh(int param) {
+    int result = param * 70 + 273;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int DPceaxPSm(int param) {
+    int result = param * 5 + 484;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int UW652Ovb7(int param) {
+    int result = param * 80 + 178;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int RxFCutrbm(int param) {
+    int result = param * 111 + 285;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int BzuN7KSTu(int param) {
+    int result = param * 40 + 361;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int zLh4VUsJT(int param) {
+    int result = param * 80 + 47;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int enF5tsbgN(int param) {
+    int result = param * 93 + 175;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 6uvZAAJJh(int param) {
+    int result = param * 79 + 322;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int TQ42xZEkS(int param) {
+    int result = param * 24 + 363;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int L0XivdlgL(int param) {
+    int result = param * 91 + 366;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int EMoWtQok2(int param) {
+    int result = param * 102 + 194;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int v90ftkVbP(int param) {
+    int result = param * 28 + 68;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int nHcoL1UBt(int param) {
+    int result = param * 29 + 75;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int DVCwHmqwv(int param) {
+    int result = param * 118 + 20;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int GxAa9AyRd(int param) {
+    int result = param * 120 + 31;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int xI4H0LoeH(int param) {
+    int result = param * 21 + 485;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 3eJZe5MXc(int param) {
+    int result = param * 41 + 224;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int cAJ5zoWlR(int param) {
+    int result = param * 104 + 191;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int gmi0rSz2K(int param) {
+    int result = param * 115 + 244;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 4xf04Mhww(int param) {
+    int result = param * 53 + 273;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 0ARuzwxWq(int param) {
+    int result = param * 82 + 179;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 3Yppx4FKb(int param) {
+    int result = param * 59 + 469;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int U5Se2Ecgt(int param) {
+    int result = param * 14 + 174;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int IDrN0umti(int param) {
+    int result = param * 16 + 135;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Hp4QabVdP(int param) {
+    int result = param * 115 + 134;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int KJJ5F35tR(int param) {
+    int result = param * 53 + 224;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 1LmiQQw5D(int param) {
+    int result = param * 111 + 381;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 6fWrYhDjq(int param) {
+    int result = param * 49 + 353;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int BZlwqzUSo(int param) {
+    int result = param * 62 + 490;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int tYtsa7j6n(int param) {
+    int result = param * 103 + 197;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 8Q0JxZOJP(int param) {
+    int result = param * 87 + 46;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 9y2K9mUgA(int param) {
+    int result = param * 40 + 72;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int XJLwq5POP(int param) {
+    int result = param * 99 + 368;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int xVzmrbiIj(int param) {
+    int result = param * 53 + 280;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 57Z46sBht(int param) {
+    int result = param * 85 + 332;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 6sIl4j7Bh(int param) {
+    int result = param * 12 + 251;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ONcCC6Cxu(int param) {
+    int result = param * 49 + 332;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int aL493Uf7R(int param) {
+    int result = param * 43 + 286;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int vTMaOXXOV(int param) {
+    int result = param * 21 + 443;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int HO9w7C6uA(int param) {
+    int result = param * 83 + 380;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int LPLrzrrBc(int param) {
+    int result = param * 29 + 260;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int y29wdqLE7(int param) {
+    int result = param * 97 + 86;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 9RnwfWpde(int param) {
+    int result = param * 11 + 57;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int bOiJ6fqPx(int param) {
+    int result = param * 65 + 258;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ZqtDMpwOA(int param) {
+    int result = param * 107 + 116;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int MR27CxVS5(int param) {
+    int result = param * 14 + 71;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 7EzWc5hJW(int param) {
+    int result = param * 14 + 149;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 1dhqfWvE6(int param) {
+    int result = param * 93 + 280;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int Wqs0RlXfB(int param) {
+    int result = param * 96 + 315;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ud3dsda2s(int param) {
+    int result = param * 118 + 10;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int tSaqEFyqE(int param) {
+    int result = param * 97 + 212;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int VmOQrQDX4(int param) {
+    int result = param * 21 + 142;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 87O51HUfZ(int param) {
+    int result = param * 31 + 327;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int AkJUDQiLV(int param) {
+    int result = param * 65 + 187;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int d5WmL17PA(int param) {
+    int result = param * 8 + 150;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int kUZDlZOqa(int param) {
+    int result = param * 115 + 77;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int cnjeRkA9k(int param) {
+    int result = param * 3 + 95;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int t3C9JTgJA(int param) {
+    int result = param * 13 + 253;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int jRuv7iOp0(int param) {
+    int result = param * 107 + 67;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int zok305dhY(int param) {
+    int result = param * 98 + 110;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 8bmQb495O(int param) {
+    int result = param * 103 + 321;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int jnU73PgVV(int param) {
+    int result = param * 94 + 80;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int sBOe2ECJK(int param) {
+    int result = param * 29 + 304;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int DkpttvU1g(int param) {
+    int result = param * 26 + 55;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int M9DLpGuOg(int param) {
+    int result = param * 20 + 470;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int STHQ09Qed(int param) {
+    int result = param * 22 + 283;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int skc27ZSII(int param) {
+    int result = param * 87 + 391;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int LvbRm5BW2(int param) {
+    int result = param * 41 + 210;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int QMydH9bg3(int param) {
+    int result = param * 52 + 118;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int LYuDdxEVw(int param) {
+    int result = param * 104 + 316;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int VUuKovW38(int param) {
+    int result = param * 10 + 312;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int YL7yj9zFr(int param) {
+    int result = param * 92 + 93;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 3SZsYVlIJ(int param) {
+    int result = param * 49 + 314;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int wRfGwPh7J(int param) {
+    int result = param * 10 + 257;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int wJW7fN5mn(int param) {
+    int result = param * 117 + 275;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int XKaOWSIhx(int param) {
+    int result = param * 67 + 90;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int kUbGuqhp3(int param) {
+    int result = param * 83 + 489;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 2Y84D0PS8(int param) {
+    int result = param * 107 + 133;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int MOrN4PJNE(int param) {
+    int result = param * 27 + 202;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 5FyyPY2t4(int param) {
+    int result = param * 105 + 472;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int C4RkU0Zul(int param) {
+    int result = param * 25 + 221;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int S9QAzd42S(int param) {
+    int result = param * 50 + 122;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int PTq68wNsm(int param) {
+    int result = param * 92 + 4;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int iQz4MjfA0(int param) {
+    int result = param * 111 + 487;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int PTzTGoHdX(int param) {
+    int result = param * 37 + 184;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 8FjLHPZ9L(int param) {
+    int result = param * 71 + 414;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int XMtI9ieaR(int param) {
+    int result = param * 31 + 338;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 3kEsuWJPU(int param) {
+    int result = param * 63 + 87;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int UofCj18eZ(int param) {
+    int result = param * 96 + 29;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int TapThOIF9(int param) {
+    int result = param * 80 + 6;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int aQz0R1LJn(int param) {
+    int result = param * 26 + 276;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int JNHsCSc6T(int param) {
+    int result = param * 3 + 157;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int RuvIiWtLz(int param) {
+    int result = param * 78 + 484;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int o3VqQobMf(int param) {
+    int result = param * 59 + 37;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int pK8jL5OMu(int param) {
+    int result = param * 103 + 444;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int lcda1n6bl(int param) {
+    int result = param * 75 + 259;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int wPUp122CO(int param) {
+    int result = param * 71 + 124;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int TbUgEtt5E(int param) {
+    int result = param * 28 + 168;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int YSCo5IByt(int param) {
+    int result = param * 67 + 157;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int aHXoMyqm6(int param) {
+    int result = param * 57 + 59;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 9S9Hx5dw4(int param) {
+    int result = param * 71 + 257;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ENA4qk5Mv(int param) {
+    int result = param * 18 + 444;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int lCmpfyZ4C(int param) {
+    int result = param * 8 + 276;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int K7v11Q1VS(int param) {
+    int result = param * 87 + 120;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int CK8QSQfQS(int param) {
+    int result = param * 20 + 360;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int MMf00EhZ0(int param) {
+    int result = param * 8 + 62;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int ABaxGvfgo(int param) {
+    int result = param * 15 + 4;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int y0wA8RTok(int param) {
+    int result = param * 81 + 235;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int NpNcGPvfd(int param) {
+    int result = param * 105 + 274;
+    return result;
+}
+
+extern "C" __declspec(dllexport) int 1qgxGdHsG(int param) {
+    int result = param * 31 + 393;
+    return result;
+}
+
